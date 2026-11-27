@@ -1,0 +1,19 @@
+name: Relatar um bug
+description: Registro rápido de bug ou comportamento inesperado.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do bug
+      placeholder: O que está acontecendo e o que era esperado?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Passos, logs ou contexto
+      placeholder: Passos para reproduzir, ambiente ou trechos de log relevantes (opcional).
+    validations:
+      required: false

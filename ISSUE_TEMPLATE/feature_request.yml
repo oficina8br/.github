@@ -1,0 +1,19 @@
+name: Sugerir melhoria ou funcionalidade
+description: Registro rápido de demanda técnica, melhoria ou nova funcionalidade.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição da demanda ou melhoria
+      placeholder: O que precisa ser feito e qual problema resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notas técnicas ou critérios de aceite
+      placeholder: Requisitos, ideias de implementação ou observações (opcional).
+    validations:
+      required: false
